@@ -1,0 +1,22 @@
+{
+	"name": "fioco",
+	"version": "0.0.1",
+	"description": "",
+	"main": "index.js",
+	"scripts": {
+		"dev": "vite"
+	},
+	"keywords": [
+		"Web-components",
+		"composition",
+		"framework"
+	],
+	"author": "Evgenii Kucheriavyi",
+	"license": "MIT",
+	"repository": "https://github.com/e-kucheriavyi/fioco",
+	"packageManager": "pnpm@10.33.0",
+	"devDependencies": {
+		"typescript": "^6.0.3",
+		"vite": "^8.0.10"
+	}
+}
